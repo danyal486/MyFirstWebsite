@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fa;
+    color: #222;
+    line-height: 1.6;
+}
+.navbar {
+    background-color: #14243d;
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 8%;
+}
+.logo {
+    font-size: 25px;
+}
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.navbar ul li a:hover {
+    color: #45b7e8;
+}
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 80px 10%;
+    gap: 50px;
+}
+.intro {
+    max-width: 550px;
+}
+.intro h1 {
+    font-size: 38px;
+    color: #14243d;
+    margin-bottom: 10px;
+}
+.intro h3 {
+    color: #2789b8;
+    margin-bottom: 20px;
+}
+.intro p {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+.btn {
+    display: inline-block;
+    background-color: #14243d;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.btn:hover {
+    background-color: #2789b8;
+}
+.profile img {
+    width: 300px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 5px solid white;
+}
+.projects {
+    padding: 60px 10%;
+    text-align: center;
+    background-color: white;
+}
+.projects h2 {
+    font-size: 30px;
+    color: #14243d;
+    margin-bottom: 30px;
+}
+.project-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+.project-card {
+    background-color: #f4f6fa;
+    padding: 25px;
+    width: 250px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.project-card:hover {
+    transform: translateY(-5px);
+}
+.footer {
+    background-color: #14243d;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+.social-links {
+    margin: 15px 0;
+}
+.social-links a {
+    color: #45b7e8;
+    text-decoration: none;
+    margin: 10px;
+}
+.social-links a:hover {
+    color: white;
+}
+.copyright {
+    margin-top: 20px;
+    font-size: 14px;
+}
+@media screen and (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .navbar ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .about {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 40px 5%;
+    }
+    .profile img {
+        width: 230px;
+        height: 270px;
+    }
+    .intro h1 {
+        font-size: 28px;
+    }
+    .project-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
